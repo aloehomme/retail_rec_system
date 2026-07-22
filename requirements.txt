@@ -1,0 +1,21 @@
+# BasketPilot — retail recommendation system.
+# Python 3.8 (tested on 3.8.19). For the notebooks also: pip install jupyter ipykernel
+
+# --- core numerics & ML ---
+numpy==1.24.3
+pandas==2.0.1
+scipy==1.10.1
+scikit-learn==1.0.2
+implicit==0.6.2          # ALS + nearest-neighbour (TIFU-KNN / EASE) recommenders
+catboost==1.2.5          # CatBoostRanker (LTR) for category / subcategory ranking
+
+# --- experiment tracking ---
+clearml==2.1.3           # metrics / model / dataset artifacts (config via ~/clearml.conf)
+
+# --- visualization (EDA & result plots) ---
+matplotlib==3.7.5
+seaborn==0.13.2
+
+# --- data prep (optional: regenerate src/data/*.csv from the source warehouse) ---
+clickhouse-connect==0.9.1
+clickhouse-driver==0.2.9

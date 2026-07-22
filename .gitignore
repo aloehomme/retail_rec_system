@@ -1,0 +1,29 @@
+# OS / editor
+.DS_Store
+*.swp
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Assistant / local config
+.claude/
+
+# Data & model artifacts (large, generated locally by build_all / notebooks)
+src/data/
+src/prod/
+src/offline_eval/
+research/catboost_info/
+
+# WIP (needs Streamlit, dropped from requirements)
+retail_app.py
+
+# Not for the public repo (internal source names / personal application materials)
+research/data_prep.ipynb
+slides/Kazantsev_CV.pdf
+slides/build_deck.py
+slides/docx/
+slides/*.pdf
+slides/*копия*
